@@ -3713,6 +3713,11 @@ export default function App() {
           ← ライブラリに戻る
         </button>
         <DeepSheetComponent />
+        <div style={{ padding: "8px 20px", borderTop: "0.5px solid #E0E0E0", textAlign: "center" }}>
+          <span style={{ fontSize: 10, color: "#999999" }}>
+            本アプリはコテンラジオを参考にした個人の学習用まとめであり、コテンラジオ公式とは関係ありません
+          </span>
+        </div>
       </div>
     );
   }
@@ -3771,6 +3776,13 @@ export default function App() {
             />
           </div>
         )}
+      </div>
+
+      {/* ── フッター ── */}
+      <div style={{ padding: "8px 20px", borderTop: "0.5px solid #E0E0E0", flexShrink: 0, textAlign: "center" }}>
+        <span style={{ fontSize: 10, color: "#999999" }}>
+          本アプリはコテンラジオを参考にした個人の学習用まとめであり、コテンラジオ公式とは関係ありません
+        </span>
       </div>
     </div>
   );
